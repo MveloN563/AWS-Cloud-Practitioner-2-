@@ -1,0 +1,29 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+credentials
+config
+
+# Temporary files
+*.tmp
+*.temp
+temp
+tempfile
+temp\ file
+text\ temp
